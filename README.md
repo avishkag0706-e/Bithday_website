@@ -79,6 +79,5 @@ Birthday-Website/
 The goal of this project was to practice HTML and CSS fundamentals by building a visually appealing birthday webpage with interactive hover effects.
 
 
-## 👨‍💻 Author
-
-Created  by **Avishka Gaikwad**
+## 👨‍💻 Author 
+**Avishka Gaikwad**
